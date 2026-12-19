@@ -8,7 +8,7 @@ import { FaWhatsapp } from 'react-icons/fa'
 const featuredServices = [
   {
     title: 'Multi-Account Social Media Growth & Content Operations',
-    badge: 'Active Agency Framework (Shoaib Projects Ltd)',
+    badge: 'Past client work at Shoaib Projects Ltd',
     description: 'End-to-end multi-account management across YouTube, TikTok, Instagram, Facebook, and LinkedIn. Structured around competitor gap analysis, targeted Reels & Shorts, weekly performance reporting, and organized Google Sheets workflows.',
     tags: ['YouTube Studio & TikTok', 'Google Sheets (Trackers)', 'Multi-Account Management', 'Competitor Analysis', 'Performance Reporting'],
     image: '/canva-service.jpg',

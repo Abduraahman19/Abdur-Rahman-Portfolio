@@ -19,7 +19,7 @@ const educationDetails = [
     institution: 'Virtual University of Pakistan',
     campus: 'Faisalabad Campus',
     period: 'In Progress',
-    detail: 'Enrolled in higher education while actively managing multi-client social accounts, Meta ad campaigns, and Shopify stores.'
+    detail: 'I am pursuing my bachelor’s degree in Faisalabad.'
   },
   {
     degree: 'FSc (Pre-Engineering)',
@@ -58,6 +58,10 @@ const cvExpertise = [
       'Theme Customization (No-Code)',
       'Inventory Tracking & Fulfillment'
     ]
+  },
+  {
+    category: 'AI Tools & Workflow',
+    skills: ['AI-Assisted Content & Copywriting', 'Research & Prompting', 'Marketing Productivity']
   },
   {
     category: 'LinkedIn Outreach',
@@ -110,7 +114,7 @@ const About = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="text-sm sm:text-base text-slate-600 dark:text-slate-300/80 max-w-xl leading-relaxed"
         >
-          Verbatim qualifications, education, and verified agency expertise from official CV.
+          My background in digital marketing, the tools I use, and my education.
         </motion.p>
       </div>
 
@@ -124,10 +128,10 @@ const About = () => {
               <span>Professional Profile</span>
             </h3>
             <p>
-              Results-focused Digital Marketer and Social Media Manager experienced in handling multi-client social accounts, Meta Ads, and Shopify stores.
+              I have 1+ year of hands-on experience supporting client projects across social media, Meta Ads, and Shopify.
             </p>
             <p>
-              Skilled in growing accounts across YouTube, TikTok, Instagram, Facebook, and LinkedIn through competitor analysis, targeted content planning, and clear performance reporting.
+              I use competitor research to plan content, Google Sheets to track results, and AI tools to research topics and draft copy.
             </p>
             <div className="pt-3 border-t border-slate-200 dark:border-blue-500/20 flex flex-wrap gap-2 text-xs font-mono">
               <span className="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-900/80 border border-slate-200 dark:border-blue-500/30 text-slate-800 dark:text-cyan-300">Meta Ads Manager & Suite</span>

@@ -171,7 +171,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-sm sm:text-base text-slate-700 dark:text-slate-300/90 leading-relaxed max-w-2xl"
           >
-            Hi, I&apos;m <strong className="text-slate-900 dark:text-white font-semibold">Abdul Rehman</strong>. Results-focused Digital Marketer and Social Media Manager experienced in handling multi-client social accounts across YouTube, TikTok, Instagram, Facebook, and LinkedIn. Proven track record in Meta Ads, turnkey Shopify stores, and B2B client acquisition with experience at <span className="text-blue-600 dark:text-cyan-300 font-medium">Shoaib Projects Ltd</span>, <span className="text-blue-600 dark:text-cyan-300 font-medium">NextLevelSoftware Company</span>, and <span className="text-blue-600 dark:text-cyan-300 font-medium">AdRightly</span>.
+            Hi, I&apos;m <strong className="text-slate-900 dark:text-white font-semibold">Abdul Rehman</strong>. I have 1+ year of experience on client projects, from planning social content to running LinkedIn outreach and supporting Meta Ads and Shopify stores. My past roles include work at <span className="text-blue-600 dark:text-cyan-300 font-medium">Shoaib Projects Ltd</span>, <span className="text-blue-600 dark:text-cyan-300 font-medium">NextLevelSoftware Company</span>, and <span className="text-blue-600 dark:text-cyan-300 font-medium">AdRightly</span>.
           </motion.p>
 
           {/* Verified Tool & Ecosystem Tags */}
@@ -337,9 +337,9 @@ const Hero = () => {
               </div>
               <div className="flex flex-col text-left">
                 <div className="flex items-center gap-1.5">
-                  <span className="text-xs font-bold text-slate-900 dark:text-white">Social Media Manager</span>
+                  <span className="text-xs font-bold text-slate-900 dark:text-white">Social Media Management Intern</span>
                   <span className="text-[10px] font-mono font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-500/20 px-1.5 py-0.2 rounded">
-                    Active
+                    Sep – Nov 2026
                   </span>
                 </div>
                 <span className="text-[10px] text-slate-600 dark:text-cyan-300/70 font-mono">
@@ -384,7 +384,7 @@ const Hero = () => {
         <div className="flex flex-col gap-1 border-r border-slate-200 dark:border-blue-500/15 pr-4 last:border-none">
           <div className="flex items-center gap-2">
             <SiYoutube className="w-4 h-4 text-rose-500" />
-            <span className="text-sm font-bold text-slate-900 dark:text-white">Social Media Manager</span>
+            <span className="text-sm font-bold text-slate-900 dark:text-white">Social Media Management Intern</span>
           </div>
           <span className="text-xs text-slate-600 dark:text-slate-400 font-mono">
             YouTube, TikTok, Reels, Stories & Google Sheets content trackers
